@@ -1,8 +1,8 @@
 class Pandacode < Formula
   desc "Desktop workspace for coding agents"
   homepage "https://github.com/aicodeking/pandacode"
-  url "https://github.com/aicodeking/pandacode/releases/download/v0.3.165/PandaCode-Linux-x86_64.AppImage"
-  sha256 "1a84acf9b2780cb95fc73a4eba0e952cbddd3eef9770a8df802b13c7f60dd313"
+  url "https://github.com/aicodeking/pandacode/releases/download/v0.3.167/PandaCode-Linux-x86_64.AppImage"
+  sha256 "548d6ab15ffb85b169ac794b5b1ec12ffa6bc9baeefcfa8ed159ba8ab8c2d7e7"
   license :cannot_represent
 
   livecheck do
@@ -14,8 +14,8 @@ class Pandacode < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/aicodeking/pandacode/releases/download/v0.3.165/PandaCode-Linux-aarch64.AppImage"
-      sha256 "5f9ec29cbbe24f351df70568a80725fe7d4f7786560c2908d0c506f35ae34a9a"
+      url "https://github.com/aicodeking/pandacode/releases/download/v0.3.167/PandaCode-Linux-aarch64.AppImage"
+      sha256 "ca717a4ed5c4869ce957d05f17355931935b7650c1bc61cdd70a4fc3d44301c0"
     end
   end
 
