@@ -1,9 +1,9 @@
 cask "pandacode" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.3.172"
-  sha256 arm:   "274c72f9bc30fe60eabfe3e19ba87455b33796dc7142ce58768ec9ff05e6f29c",
-         intel: "7e619dbf9d8856ad88d9b769b7cbe3e075b454320fae8068b750caee9b2a45a1"
+  version "0.3.173"
+  sha256 arm:   "a428c850ea7ae091cec96d8bb7e453a28e22410a359b2bedb080e2dedcb7ff6f",
+         intel: "576d7a460779d720e6773b73b15f4df721dc433c37cf198ab6b79f99676922c2"
 
   url "https://github.com/aicodeking/pandacode/releases/download/v#{version}/PandaCode-macOS-#{arch}.dmg"
   name "PandaCode"
